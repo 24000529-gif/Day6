@@ -1,0 +1,23 @@
+.container {
+  width: 1000px;
+  padding: 10px;
+  border: 1px solid;
+  color: pink;
+  display: grid;
+  grid-template-columns: repeat(4, auto);
+  grid-template-rows: repeat(2, 50px);
+  gap: 20px;
+}
+
+.item {
+  width: 250px;
+  border: 1px solid;
+  color: black;
+}
+
+.item1,
+.item6{
+  grid-row: 1/39pp6;
+}
+ 
+
